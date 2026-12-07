@@ -192,3 +192,4 @@
 　出典：ネットショップ担当者フォーラム（アクル） https://netshop.impress.co.jp/n/2026/12/07/17148 ／ネットショップ担当者フォーラム（marble ASP） https://netshop.impress.co.jp/n/2026/12/07/17146 ／日本経済新聞（ツクモ） https://www.nikkei.com/article/DGXZQOUC0497Q0U6A201C2000000/ ／セルフプラス（ダイソー） https://self-plus.co.jp/knowledge/ec-news/daiso-store-order-system-unauthorized-access-266080-2026-12/
 ・【ネタ候補・2026/12/07 週次調査】他人のQRコード決済アカウントで約150件の買い物！中国籍の男3人が逮捕。PayPayなどで仕入れるせどらーが気をつけること（警視庁。乗っ取られたアカウントで商品をだまし取った例。QR決済のパスワード・利用通知の設定、など。えびおがQR決済で仕入れているかは【要確認】）
 　出典：セキュリティ対策Lab https://rocket-boys.co.jp/security-measures-lab/qr-code-payment-account-fraud-150-cases-202612/
+・2026/12/07 毎日調査①：佐川急便が2027/1/1から宅配便料金を平均約13.8％値上げ（2026/10/2発表。年内に送料と商品の値段を見直す。福山通運も約2割値上げの報道あり・公式で要確認。今日はこの1つだけ）（https://netshop.impress.co.jp/n/2026/10/05/16820）
