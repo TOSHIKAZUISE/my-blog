@@ -211,3 +211,5 @@
 　出典：ネクストラボ（2026年12月の公表一覧） https://nextlabs.jp/insights/security-log-2026-12/ ／日本経済新聞（ゴールドウインの適時開示） https://www.nikkei.com/nkd/disclosure/tdnr/20261210594681/ ／Qiita（12/7〜12/13 のまとめ） https://qiita.com/IdealArchitects_Miyajima/items/d5816aaf5bc43d1dbcbd
 ・【ネタ候補・2026/12/14 週次調査】「楽天ポイントの有効期限が近づいています」は偽メール！年末にポイントを使い切りたい気持ちを狙う手口（12/11 迷惑メール相談センターが注意喚起。楽天銀行を装う。ポイントせどりの人ほど気になる件名。期限は楽天の公式アプリで確かめる、など。point-site-hikaku や楽天マラソンの記事とつなげられる）
 　出典：迷惑メール相談センター https://www.dekyo.or.jp/soudan/index.html
+・2026/12/15 毎日調査①：Amazonが「Amazonファミリー」を日本で開始（プライム特典を同居の大人1人と無料で共有。2026/12/14報道。条件は要確認）（https://www.techno-edge.net/article/2026/12/14/5995.html）
+・2026/12/15 毎日調査②：メルカリが透明性レポート2026年上半期版を公開（問い合わせ率0.35%、補償実施率99.5%。公開日は要確認）（https://jp-news.mercari.com/info/54623）
