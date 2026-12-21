@@ -232,3 +232,5 @@
 　出典：迷惑メール相談センター https://www.dekyo.or.jp/soudan/index.html ／フィッシングJP https://phishing.jp/phishing/
 ・【ネタ候補・2026/12/21 週次調査】仕入れでカードをたくさん使う12月に届く「楽天カード ご請求金額のご案内」の偽メール。本物の請求は公式アプリで確かめる（12/17・18 ごろの注意喚起。セールの仕入れで請求額が大きい月ほど「確かめなきゃ」と開いてしまう。せどりのクレカ払い・締め日の記事とつなげられる）
 　出典：迷惑メール相談センター https://www.dekyo.or.jp/soudan/index.html ／マカフィー（ホリデー詐欺140%増） https://www.mcafee.com/blogs/ja-jp/internet-security/holiday-shopping-scams-research-2026/
+・2026/12/22 毎日調査①：Amazon日本の手数料が2027/4/1から変わる。一部カテゴリーで750円超の商品の販売手数料が0.7ポイント上がり（メディア・ゲームは値段に関係なく）、小型サイズが広がりFBA配送手数料は5円アップ。一方、低価格FBAの対象は1,000円→1,500円に広がる（日付・数字は【要確認】）（出どころ：Amazonセラーセントラル 出品者フォーラム https://sellercentral-japan.amazon.com/seller-forums ）
+・2026/12/22 毎日調査②（続報）：AOKI・ORIHICAの公式オンラインショップに不正アクセス2件（店頭注文のお客さん情報、管理画面のアカウント情報）。12/7のアクル（不正ログイン対策サービス）の件の続き（公式発表は【要確認】）（出どころ：https://act1.co.jp/2026-12-21-10/ ／https://netshop.impress.co.jp/n/2026/12/07/17148 ）
