@@ -236,3 +236,5 @@
 ・2026/12/22 毎日調査②（続報）：AOKI・ORIHICAの公式オンラインショップに不正アクセス2件（店頭注文のお客さん情報、管理画面のアカウント情報）。12/7のアクル（不正ログイン対策サービス）の件の続き（公式発表は【要確認】）（出どころ：https://act1.co.jp/2026-12-21-10/ ／https://netshop.impress.co.jp/n/2026/12/07/17148 ）
 ・2026/12/23 毎日調査①（続報）：楽天市場の出店料アップ（2027/2/1から、スタンダード月9万円と報道）。古い出店者の猶予や特別解約の申請は2027/1/4 10時までと報道（公式で【要確認】。12/01②の続報）（https://news.yahoo.co.jp/articles/8b165a73ee7b50df31bda8cdea6caec7fc9cb50f ／ https://www.5springs.co.jp/blog/rakuten-monthly-fee-revision-2027/ ）
 ・2026/12/23 毎日調査②：ミーレが2027/1/7から、KEFが2027/1/26から値上げ（値上げ前の仕入れの話。無印の値上げとつなげる。売値が上がるかは【要確認】）（https://kaden.watch.impress.co.jp/docs/news/2150391.html ／ https://news.kakaku.com/prdnews/cd=kaden/ctcd=2044/id=161195/ ）
+・2026/12/24 毎日調査①：Amazonの「祝日設定」を出品者が自分で登録する仕様に。年末年始の休みの登録をわすれると出荷がおくれて見えるおそれ（内容と日付は【要確認】）（出どころ：https://sellercentral.amazon.co.jp/seller-forums/discussions/t/83672c46-c4c6-4b81-9997-6efb54a5da43 ）
+・2026/12/24 毎日調査②：Amazon自己発送（FBM）で、配送日数を手動設定する注文に期日内配送率97%以上の条件（2026/11/9から、と紹介。公式は【要確認】）（出どころ：https://www.sellersprite.com/jp/blog/amazon-fbm-otdr-shipping-automation ）
